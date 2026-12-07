@@ -12,8 +12,9 @@ So, not only UART any complex hardware like an sensor, or an chip module, or an 
 Follow this link to know more: https://www.wevolver.com/article/uart-protocol-understanding-serial-communication-for-engineers
 
 
-
-There are 10 major steps we need to go through to build the UART driver from scrach on an linux environment. 
+Now,
+There are 10 major steps we need to go through to build the UART driver from scrach on an linux environment.
+We will see each one by one.
 
 # Step 01: Hardware Investigation
 To build a device driver for a hardware we need to understand which exact hardware we have for which we are supposed to build a device driver for! To do that we need to investigate things first using mostly datasheet or using simple commands or looking into the device tree blob(What it is exactly we will see soon).
