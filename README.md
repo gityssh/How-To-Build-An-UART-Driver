@@ -975,8 +975,7 @@ Before that, we need to understand how Linux kernel modules work, how to build t
 
 
 
-
-
+# Step 03: Linux Kernel Modules and Building a Driver
 
 ## 3.1 What Is a Kernel Module?
 
